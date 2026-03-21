@@ -211,6 +211,22 @@
       ]
     },
     {
+      "id": "lang:csharp",
+      "family": "language",
+      "description": "C# and .NET application engineering guidance. Currently resolves through the shared framework-language module.",
+      "modules": [
+        "framework-language"
+      ]
+    },
+    {
+      "id": "framework:aspnet",
+      "family": "framework",
+      "description": "ASP.NET Core engineering guidance including minimal APIs, EF Core, OpenTelemetry, and .NET Aspire. Currently resolves through the shared framework-language module.",
+      "modules": [
+        "framework-language"
+      ]
+    },
+    {
       "id": "framework:laravel",
       "family": "framework",
       "description": "Laravel patterns, TDD, verification, and security guidance. Resolves through framework-language and security modules.",

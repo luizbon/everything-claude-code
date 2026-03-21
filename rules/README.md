@@ -18,7 +18,8 @@ rules/
 ├── python/          # Python specific
 ├── golang/          # Go specific
 ├── swift/           # Swift specific
-└── php/             # PHP specific
+├── php/             # PHP specific
+└── csharp/          # C# and .NET specific
 ```
 
 - **common/** contains universal principles — no language-specific code examples.
@@ -35,6 +36,8 @@ rules/
 ./install.sh golang
 ./install.sh swift
 ./install.sh php
+./install.sh csharp
+./install.sh dotnet   # alias for csharp
 
 # Install multiple languages at once
 ./install.sh typescript python
@@ -58,6 +61,7 @@ cp -r rules/python ~/.claude/rules/python
 cp -r rules/golang ~/.claude/rules/golang
 cp -r rules/swift ~/.claude/rules/swift
 cp -r rules/php ~/.claude/rules/php
+cp -r rules/csharp ~/.claude/rules/csharp
 
 # Attention ! ! ! Configure according to your actual project requirements; the configuration here is for reference only.
 ```
