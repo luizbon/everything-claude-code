@@ -857,13 +857,14 @@ Each component is fully independent.
 </details>
 
 <details>
-<summary><b>Does this work with Cursor / OpenCode / Codex / Antigravity?</b></summary>
+<summary><b>Does this work with Cursor / OpenCode / Codex / Antigravity / Gemini CLI?</b></summary>
 
 Yes. ECC is cross-platform:
 - **Cursor**: Pre-translated configs in `.cursor/`. See [Cursor IDE Support](#cursor-ide-support).
 - **OpenCode**: Full plugin support in `.opencode/`. See [OpenCode Support](#-opencode-support).
 - **Codex**: First-class support for both macOS app and CLI, with adapter drift guards and SessionStart fallback. See PR [#257](https://github.com/affaan-m/everything-claude-code/pull/257).
 - **Antigravity**: Tightly integrated setup for workflows, skills, and flattened rules in `.agent/`. See [Antigravity Guide](docs/ANTIGRAVITY-GUIDE.md).
+- **Gemini CLI**: Full support — rules, skills, agents, hooks (translated), commands (TOML), and MCP servers. See [Gemini CLI Support](#-gemini-cli-support).
 - **Claude Code**: Native — this is the primary target.
 </details>
 
@@ -1052,6 +1053,61 @@ ECC ships three sample role configs:
 | `explorer` | Read-only codebase evidence gathering before edits |
 | `reviewer` | Correctness, security, and missing-test review |
 | `docs_researcher` | Documentation and API verification before release/docs changes |
+
+---
+
+## 🔷 Gemini CLI Support
+
+ECC provides **full Gemini CLI support** including rules, skills, agents (with experimental subagent opt-in), hooks (translated to Gemini event names), slash commands (TOML format), and MCP server configurations.
+
+### Quick Start
+
+```bash
+# Install ECC for Gemini CLI
+./install.sh --target gemini typescript   # or any language
+
+# Optional: enable experimental subagent support
+node scripts/generate-gemini-config.js ~/.gemini/settings.json --enable-subagents
+```
+
+### What's Installed to `~/.gemini/`
+
+| Component | Location | Notes |
+|-----------|----------|-------|
+| Rules | `~/.gemini/rules/` | All language and common rules |
+| Skills | `~/.gemini/skills/` | All selected skills |
+| Agents | `~/.gemini/agents/` | Experimental — opt-in via prompt |
+| MCP Servers | `~/.gemini/settings.json` | Same structure as Claude Code |
+| Hooks | `~/.gemini/settings.json` | Translated event names |
+| Commands | `~/.gemini/commands/` | TOML format |
+
+### Hook Event Mapping
+
+| Claude Code | Gemini CLI |
+|-------------|-----------|
+| `PreToolUse` | `BeforeTool` |
+| `PostToolUse` | `AfterTool` |
+| `Stop` | `AfterAgent` |
+| `PreCompact` | `PreCompress` |
+| `SessionStart` | `SessionStart` |
+| `SessionEnd` | `SessionEnd` |
+| `PostToolUseFailure` | *(not supported)* |
+
+### Subagents (Experimental)
+
+Gemini CLI supports subagents in experimental mode. During `install.sh --target gemini` you will be prompted:
+
+```
+Enable experimental subagent support? [y/N]:
+```
+
+Or bypass the prompt with flags: `--enable-subagents` / `--no-subagents`
+
+### Model Configuration
+
+`.gemini/settings.json` includes two pre-configured model aliases:
+- **`default`** — `gemini-2.5-pro` with thinking budget 8000
+- **`fast`** — `gemini-2.0-flash` for lightweight tasks
 
 ---
 

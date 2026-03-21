@@ -9,9 +9,10 @@
         "rules"
       ],
       "targets": [
+        "antigravity",
         "claude",
         "cursor",
-        "antigravity"
+        "gemini"
       ],
       "dependencies": [],
       "defaultInstall": true,
@@ -28,10 +29,11 @@
         "AGENTS.md"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [],
@@ -47,9 +49,10 @@
         "commands"
       ],
       "targets": [
+        "antigravity",
         "claude",
         "cursor",
-        "antigravity",
+        "gemini",
         "opencode"
       ],
       "dependencies": [],
@@ -68,6 +71,7 @@
       "targets": [
         "claude",
         "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [],
@@ -89,8 +93,9 @@
       ],
       "targets": [
         "claude",
-        "cursor",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [],
@@ -138,10 +143,11 @@
         "skills/springboot-verification"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -165,10 +171,11 @@
         "skills/postgres-patterns"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -198,10 +205,11 @@
         "skills/verification-loop"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -225,10 +233,11 @@
         "the-security-guide.md"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -248,10 +257,11 @@
         "skills/exa-search"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -273,10 +283,11 @@
         "skills/market-research"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -295,10 +306,11 @@
         "skills/x-api"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -319,8 +331,9 @@
       ],
       "targets": [
         "claude",
-        "cursor",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -371,10 +384,11 @@
         "skills/swiftui-patterns"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -408,10 +422,11 @@
         "skills/team-builder"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -430,10 +445,11 @@
         "skills/docker-patterns"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -458,10 +474,11 @@
         "skills/returns-reverse-logistics"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
@@ -480,10 +497,11 @@
         "skills/visa-doc-translate"
       ],
       "targets": [
-        "claude",
-        "cursor",
         "antigravity",
+        "claude",
         "codex",
+        "cursor",
+        "gemini",
         "opencode"
       ],
       "dependencies": [
